@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+.venv/
+.conda/
+
+# Data
+data/raw/
+data/processed/
+
+# Models
+models/
+*.pkl
+*.bin
+
+# HuggingFace / Torch cache
+.cache/
+.huggingface/
+torch_cache/
+
+# OS
+.DS_Store
+Thumbs.db
